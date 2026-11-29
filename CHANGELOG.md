@@ -6,6 +6,13 @@ conventional commits between release tags. Format follows
 tag matches the upstream peass-ng pin version (`YYYYMMDD-<sha>`); this
 repo is not on a semver track.
 
+## [20261129-aa742b62] - 2026-11-29
+
+### Chores
+- Bump linpeas to 20261129-aa742b62 ([#1535](https://github.com/rvenutolo/linPEAS-flake/pull/1535))
+- Update dependency trufflesecurity/trufflehog to v3.100.0 ([#1532](https://github.com/rvenutolo/linPEAS-flake/pull/1532))
+- Update dependency nix to v2.36.0 ([#1531](https://github.com/rvenutolo/linPEAS-flake/pull/1531))
+
 ## [20261126-5589f45b] - 2026-11-26
 
 ### Chores
