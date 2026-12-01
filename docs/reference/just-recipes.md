@@ -1,7 +1,7 @@
 # Just recipes
 
 `just` is the task runner for this repo. Recipes are defined in the
-top-level `justfile` and discoverable by running `just` with no
+top-level `.justfile` and discoverable by running `just` with no
 arguments inside the devshell:
 
 ```sh

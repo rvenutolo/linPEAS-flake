@@ -104,7 +104,7 @@ in
     # justfile is parsed by `just`, not bash; shellcheck
     # misidentifies it as shell because the first line looks
     # like a comment.
-    excludes = [ "^justfile$" ];
+    excludes = [ "^\\.justfile$" ];
     # `-x`/`--external-sources`: scripts/*.sh source scripts/lib/log.sh
     # via a runtime-computed BASH_SOURCE path, which shellcheck cannot
     # statically resolve. Without `-x`, SC1091 fires unpredictably —

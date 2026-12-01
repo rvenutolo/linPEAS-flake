@@ -89,7 +89,7 @@ in
       export PATH="${toolPath}:$PATH"
       exec ${pkgs-unstable.bash}/bin/bash scripts/refresh-just-recipes.sh --check
     ''}";
-    files = "^(justfile|README\\.md|docs/reference/just-recipes\\.md|scripts/refresh-just-recipes\\.sh)$";
+    files = "^(\\.justfile|README\\.md|docs/reference/just-recipes\\.md|scripts/refresh-just-recipes\\.sh)$";
     pass_filenames = false;
     language = "system";
   };
@@ -175,7 +175,7 @@ in
       export PATH="${toolPath}:$PATH"
       exec ${pkgs-unstable.bash}/bin/bash scripts/refresh-pin-parity.sh --check
     ''}";
-    files = "^((.*/)?(justfile|\\.envrc)|.*\\.(sh|nix|toml|ya?ml|json|md))$";
+    files = "^((.*/)?(\\.justfile|\\.envrc)|.*\\.(sh|nix|toml|ya?ml|json|md))$";
     pass_filenames = false;
     language = "system";
   };
