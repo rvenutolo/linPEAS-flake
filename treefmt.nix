@@ -52,7 +52,7 @@
       ];
     };
     # `just --fmt --unstable --indentation 2` formats the top-level
-    # `justfile` to match the repo-wide 2-space convention.
+    # `.justfile` to match the repo-wide 2-space convention.
     just = {
       enable = true;
     };

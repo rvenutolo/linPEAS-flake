@@ -15,7 +15,7 @@ Wired in `treefmt.nix`. Run via `nix fmt` or `just fmt`. Pre-commit hook
 | mdformat  | `*.md` (with gfm + frontmatter + mkdocs + footnote + toc plugins) |
 | shfmt     | shell scripts and `.envrc`, 2-space indent                        |
 | taplo     | TOML                                                              |
-| just      | `justfile`                                                        |
+| just      | `.justfile`                                                       |
 
 Prettier's YAML quote rewriting is covered in
 [Treefmt YAML quote gotcha](#treefmt-yaml-quote-gotcha).
@@ -29,7 +29,7 @@ under `nix/hooks/`, not the symlink target.
 
 Representative hooks: actionlint, check-jsonschema, commitlint
 (commit-msg), deadnix, editorconfig-checker, markdownlint, mypy-strict, nixfmt,
-octoscan, statix, typos, yamllint, shellcheck (skipping `justfile`),
+octoscan, statix, typos, yamllint, shellcheck (skipping `.justfile`),
 treefmt, zizmor (`--min-severity=low`), flake-show-fresh,
 uses-sha-pinned. The full list is generated from the hook manifests —
 see [Git workflow → Pre-commit hooks](git.md#pre-commit-hooks).
@@ -339,7 +339,7 @@ the enumerated planning and review labels above are blocked.
     <!-- BEGIN ephemeral-refs-gap -->
 
     File types no extractor claims and that carry `#` comments:
-    `.awk`, `.envrc`, `.gitignore`, `.ini`, `.py`, `.toml`, `.txt`, `docs-audit-state`, `justfile`.
+    `.awk`, `.envrc`, `.gitignore`, `.ini`, `.justfile`, `.py`, `.toml`, `.txt`, `docs-audit-state`.
     No blocking shape appears in any of them.
 
     <!-- END ephemeral-refs-gap -->

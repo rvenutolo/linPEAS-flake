@@ -89,7 +89,7 @@ readonly SCAN_GLOBS=(
   'README.md'
   'SECURITY.md'
   'CHANGELOG.md'
-  'justfile'
+  '.justfile'
   'nix/**/*.nix'
   'nix/*.nix'
   'flake.nix'
