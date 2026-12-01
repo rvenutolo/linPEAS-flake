@@ -25,7 +25,7 @@ the markers by hand.
 │   ├───aarch64-linux
 │   │   ├───devshell-renderer-python: derivation 'check-devshell-renderer-python'
 │   │   ├───formatting: derivation 'treefmt-check'
-│   │   ├───linpeas-build: derivation 'linpeas-20261130-3d67d2ad'
+│   │   ├───linpeas-build: derivation 'linpeas-20261201-138d7e76'
 │   │   ├───linpeas-folder-scan: derivation 'linpeas-folder-scan'
 │   │   ├───linpeas-runs-under-dash: derivation 'linpeas-runs-under-dash'
 │   │   ├───lint-shell-tools: derivation 'check-lint-shell-tools'
@@ -33,7 +33,7 @@ the markers by hand.
 │   └───x86_64-linux
 │       ├───devshell-renderer-python: derivation 'check-devshell-renderer-python'
 │       ├───formatting: derivation 'treefmt-check'
-│       ├───linpeas-build: derivation 'linpeas-20261130-3d67d2ad'
+│       ├───linpeas-build: derivation 'linpeas-20261201-138d7e76'
 │       ├───linpeas-folder-scan: derivation 'linpeas-folder-scan'
 │       ├───linpeas-runs-under-dash: derivation 'linpeas-runs-under-dash'
 │       ├───lint-shell-tools: derivation 'check-lint-shell-tools'
@@ -55,24 +55,24 @@ the markers by hand.
 └───packages
     ├───aarch64-linux
     │   ├───cosign: package 'cosign-3.1.3'
-    │   ├───default: package 'linpeas-20261130-3d67d2ad'
+    │   ├───default: package 'linpeas-20261201-138d7e76'
     │   ├───diffoscopeMinimal: package 'diffoscope-338'
     │   ├───git-cliff: package 'git-cliff-2.14.2'
-    │   ├───linpeas: package 'linpeas-20261130-3d67d2ad'
+    │   ├───linpeas: package 'linpeas-20261201-138d7e76'
     │   ├───linpeas-image: package 'linpeas.tar.gz'
     │   ├───nix: package 'nix-2.35.6'
     │   ├───octoscan: package 'octoscan-0.1.7'
-    │   └───site: package 'linpeas-flake-site-20261130-3d67d2ad'
+    │   └───site: package 'linpeas-flake-site-20261201-138d7e76'
     └───x86_64-linux
         ├───cosign: package 'cosign-3.1.3'
-        ├───default: package 'linpeas-20261130-3d67d2ad'
+        ├───default: package 'linpeas-20261201-138d7e76'
         ├───diffoscopeMinimal: package 'diffoscope-338'
         ├───git-cliff: package 'git-cliff-2.14.2'
-        ├───linpeas: package 'linpeas-20261130-3d67d2ad'
+        ├───linpeas: package 'linpeas-20261201-138d7e76'
         ├───linpeas-image: package 'linpeas.tar.gz'
         ├───nix: package 'nix-2.35.6'
         ├───octoscan: package 'octoscan-0.1.7'
-        └───site: package 'linpeas-flake-site-20261130-3d67d2ad'
+        └───site: package 'linpeas-flake-site-20261201-138d7e76'
 ```
 
 <!-- END flake-show -->
