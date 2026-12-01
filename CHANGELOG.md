@@ -6,6 +6,14 @@ conventional commits between release tags. Format follows
 tag matches the upstream peass-ng pin version (`YYYYMMDD-<sha>`); this
 repo is not on a semver track.
 
+## [20261201-138d7e76] - 2026-12-01
+
+### Build
+- Rename justfile to .justfile ([#1540](https://github.com/rvenutolo/linPEAS-flake/pull/1540))
+
+### Chores
+- Bump linpeas to 20261201-138d7e76 ([#1541](https://github.com/rvenutolo/linPEAS-flake/pull/1541))
+
 ## [20261130-3d67d2ad] - 2026-11-30
 
 ### Chores
