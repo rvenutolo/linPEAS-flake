@@ -100,7 +100,7 @@ function main() {
   cp -- "${BACKUP}" "${DOC}"
   rm --force -- "${stderr_file}" "${stdout_file}" "${outcome_file}"
 
-  # Assertion 4: the generator no longer discards nix stderr.
+  # Assertion 4: the generator surfaces nix stderr.
   if grep -Eq 'nix flake show .*2>[[:space:]]*/dev/null' "${SCRIPT}"; then
     fail 'nix flake show still discards stderr to /dev/null'
   else

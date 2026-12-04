@@ -8,8 +8,8 @@ outside this comparison: it reads the audit's own specification, not the
 user-facing docs, so no granularity choice there applies to it. The numbers below come
 from the seeded-defect recall harness in [`seeded-defects/`](seeded-defects/)
 (`plant.sh` → run the audit → `score.sh`); recall is measured over two runs
-per configuration against the same planted seed set — the seven categories
-present when the comparison was run — while the token figures come from one
+per configuration against the same planted set of seven seed categories,
+while the token figures come from one
 measured run each (see the ship gate below).
 
 The sibling [`evals.json`](evals.json) is a different instrument: a
@@ -35,19 +35,13 @@ recall measurement, so none of the numbers below come from it.
 | merged (shipped)     | 4       | 100%                                 | ~240k                   | ~29% |
 | security+root merged | 3       | 100%                                 | not comparable          | —    |
 
-All three configurations caught every measured seed in both runs — the seven
-categories that existed then (ghost CI job, lint-group mislabel, cron drift,
-stale ref, internal-link, required-check count, ephemeral). The
-`false-exclusive` seed was added after this comparison, so it is absent from the
-rows above. It has since been measured under the shipped four-reader map
-only; the other two configurations have not been re-run with it. Its
-readings are in [`seeded-defects/README.md`](seeded-defects/README.md).
-`near-miss-exclusive` was added later still and measured the same way, in a
-two-run pass over all nine seeds that scored 18/18; it hit 2/2 in that pass,
-and 1/2 in the next M=2 run — `seeded-defects/README.md` carries every
-reading since. Seeds added after that pass are measured and
-recorded in [`seeded-defects/README.md`](seeded-defects/README.md), which is
-the record of the current set. The merged map cuts total
+All three configurations caught every measured seed in both runs. The rows
+cover seven seed categories: ghost CI job, lint-group mislabel, cron drift,
+stale ref, internal-link, required-check count, ephemeral. The rest of the
+seed set, `false-exclusive` and `near-miss-exclusive` among it, is measured
+under the shipped four-reader map only; its readings are in
+[`seeded-defects/README.md`](seeded-defects/README.md), which is the record
+of the current set. The merged map cuts total
 reader-tokens ~29% because most of a reader's cost is fixed per-agent overhead
 (re-reading the ground-truth bundle, tool setup); three readers collapsed into
 `core-docs` and two into `arch+dev` eliminate that overhead while the same documents still get
@@ -110,8 +104,8 @@ the manifest, and its output carries no token column.
 
 A configuration ships only if recall on the seeds the comparison above
 measured stays at 100% across two runs (no seed category of those dropped)
-**and** reader-tokens fall below the per-subdirectory baseline. Seeds added
-since are scored in [`seeded-defects/README.md`](seeded-defects/README.md),
+**and** reader-tokens fall below the per-subdirectory baseline. The other
+seeds are scored in [`seeded-defects/README.md`](seeded-defects/README.md),
 whose last measurement is below 100% in the generator class. A configuration
 whose cost was never measured head-to-head is
 *unevaluated* against that gate, not failed by it. The recorded token figures
