@@ -28,6 +28,7 @@ commit. Do not edit the block between the markers by hand.
 Patterns excluded from every formatter:
 
 ```text
+*.diff
 *.lock
 *.patch
 .editorconfig
