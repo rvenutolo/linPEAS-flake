@@ -42,7 +42,7 @@ else
   # pin in the repo then goes unread behind an exit 0. The breadth
   # assertion below is what separates those two, so LINT_ALLOW_EMPTY_SCAN is
   # forced on each per-root call: a producer failure still aborts the run,
-  # but a present-and-empty root no longer does on its own.
+  # but a present-and-empty root does not on its own.
   if [[ -d .github/workflows ]]; then
     workflow_paths=()
     LINT_ALLOW_EMPTY_SCAN=1 enumerate_into workflow_paths 'find .github/workflows' \

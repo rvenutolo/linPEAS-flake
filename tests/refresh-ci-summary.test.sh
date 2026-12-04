@@ -96,8 +96,8 @@ function main() {
     fail '--check failed right after generate'
   fi
 
-  # Assertion 2: the regenerated block is exhaustive — contains required
-  # contexts that were missing from the old curated summary.
+  # Assertion 2: the regenerated block is exhaustive: it contains every
+  # required context.
   if grep --quiet 'gitleaks' "${DOC}" &&
     grep --quiet 'required-checks-no-paths' "${DOC}"; then
     pass 'block is exhaustive (contains gitleaks and required-checks-no-paths)'
