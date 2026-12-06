@@ -6,6 +6,11 @@ conventional commits between release tags. Format follows
 tag matches the upstream peass-ng pin version (`YYYYMMDD-<sha>`); this
 repo is not on a semver track.
 
+## [20261205-eea429cd] - 2026-12-06
+
+### Chores
+- Bump linpeas to 20261205-eea429cd ([#1561](https://github.com/rvenutolo/linPEAS-flake/pull/1561))
+
 ## [20261205-231dfbac] - 2026-12-05
 
 ### Chores
