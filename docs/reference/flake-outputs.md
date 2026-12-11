@@ -54,9 +54,9 @@ the markers by hand.
 │   └───default: Nixpkgs overlay
 └───packages
     ├───aarch64-linux
-    │   ├───cosign: package 'cosign-3.1.3'
+    │   ├───cosign: package 'cosign-3.1.6'
     │   ├───default: package 'linpeas-20261207-948540be'
-    │   ├───diffoscopeMinimal: package 'diffoscope-338'
+    │   ├───diffoscopeMinimal: package 'diffoscope-341'
     │   ├───git-cliff: package 'git-cliff-2.14.2'
     │   ├───linpeas: package 'linpeas-20261207-948540be'
     │   ├───linpeas-image: package 'linpeas.tar.gz'
@@ -64,9 +64,9 @@ the markers by hand.
     │   ├───octoscan: package 'octoscan-0.1.7'
     │   └───site: package 'linpeas-flake-site-20261207-948540be'
     └───x86_64-linux
-        ├───cosign: package 'cosign-3.1.3'
+        ├───cosign: package 'cosign-3.1.6'
         ├───default: package 'linpeas-20261207-948540be'
-        ├───diffoscopeMinimal: package 'diffoscope-338'
+        ├───diffoscopeMinimal: package 'diffoscope-341'
         ├───git-cliff: package 'git-cliff-2.14.2'
         ├───linpeas: package 'linpeas-20261207-948540be'
         ├───linpeas-image: package 'linpeas.tar.gz'
