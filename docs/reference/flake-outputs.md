@@ -54,23 +54,23 @@ the markers by hand.
 │   └───default: Nixpkgs overlay
 └───packages
     ├───aarch64-linux
-    │   ├───cosign: package 'cosign-3.1.3'
+    │   ├───cosign: package 'cosign-3.1.7'
     │   ├───default: package 'linpeas-20261231-ef747286'
-    │   ├───diffoscopeMinimal: package 'diffoscope-338'
+    │   ├───diffoscopeMinimal: package 'diffoscope-343'
     │   ├───git-cliff: package 'git-cliff-2.14.2'
     │   ├───linpeas: package 'linpeas-20261231-ef747286'
     │   ├───linpeas-image: package 'linpeas.tar.gz'
-    │   ├───nix: package 'nix-2.35.6'
+    │   ├───nix: package 'nix-2.35.6+1'
     │   ├───octoscan: package 'octoscan-0.1.7'
     │   └───site: package 'linpeas-flake-site-20261231-ef747286'
     └───x86_64-linux
-        ├───cosign: package 'cosign-3.1.3'
+        ├───cosign: package 'cosign-3.1.7'
         ├───default: package 'linpeas-20261231-ef747286'
-        ├───diffoscopeMinimal: package 'diffoscope-338'
+        ├───diffoscopeMinimal: package 'diffoscope-343'
         ├───git-cliff: package 'git-cliff-2.14.2'
         ├───linpeas: package 'linpeas-20261231-ef747286'
         ├───linpeas-image: package 'linpeas.tar.gz'
-        ├───nix: package 'nix-2.35.6'
+        ├───nix: package 'nix-2.35.6+1'
         ├───octoscan: package 'octoscan-0.1.7'
         └───site: package 'linpeas-flake-site-20261231-ef747286'
 ```
